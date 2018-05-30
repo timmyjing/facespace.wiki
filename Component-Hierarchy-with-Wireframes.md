@@ -4,15 +4,20 @@ Facespace Component Hierarchy
 
 
 General
-* App * NavBar * Main * Footer
+* App > NavBar, Main, Footer
 
 SessionForm
-* SessionFormContainer * SessionForm
-* UserFormContainer * UserForm
+* SessionFormContainer > SessionForm
+* UserFormContainer > UserForm
 
 DashBoard
-* CommentsContainer (NewsFeedContainer in Wireframe) * CommentsIndex * CommentsItem
+* CommentsContainer (NewsFeedContainer in Wireframe) > CommentsIndex, CommentsItem
+* CommentsFormContainer > CommentsForm
 
 
 Profile
-* CommentsContainer (NewsFeedContainer in Wireframe) * CommentsIndex * CommentsItem
+* CommentsFormContainer > CommentForm
+* CommentsContainer > CommentsIndex, CommentsItem
+* FriendsContainer > FriendsIndex, FriendsItem
+* UserInfoContainer > UserInfo, UserInfoItem
+* UserImageContainers > UserImages,UserImageItem
