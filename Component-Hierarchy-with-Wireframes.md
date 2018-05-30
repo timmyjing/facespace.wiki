@@ -1,5 +1,3 @@
-*WIREFRAME IMAGES PENDING, AM NOT CURRENTLY ABLE TO HOST THEM*
-
 Facespace Component Hierarchy
 
 
@@ -22,4 +20,4 @@ Profile
 * FriendsContainer > FriendsIndex, FriendsItem
 * UserInfoContainer > UserInfo, UserInfoItem
 * UserImageContainers > UserImages,UserImageItem
-
+![](https://raw.githubusercontent.com/timmyjing/facespace/master/wiki/UserShow.jpg)
