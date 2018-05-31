@@ -34,6 +34,8 @@
       }
     }
   },
+  current_user: {
+  },
   friend_requests: {
 
   },
