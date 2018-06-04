@@ -42,11 +42,24 @@
 ***
 
 # PROFILE
+
+NOTE: Might put some information on the users table otherwise will have to create a new profile entry for someone once their user information saves.
+
 <table>
     <tr>
         <th>Column Name</th>
         <th>Data Type</th>
         <th>Details</th>
+    </tr>
+    <tr>
+        <td>id</td>
+        <td>integer</td>
+        <td>not null, primary key</td>
+    </tr>
+    <tr>
+        <td>user_id</td>
+        <td>integer</td>
+        <td>not null, foreign key, references users, dependent destroy</td>
     </tr>
     <tr>
         <td>birth_date</td>
