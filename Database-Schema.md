@@ -148,8 +148,34 @@ Statuses will be posts where receiver id is the same as the author id. This make
 
 
 ***
-# FRIENDS
-friendship will need to be bidirectional
+# FRIEND REQUESTS
+Friend requests will be created with a status of "PENDING". This will be updated once the
+requestee accepts or destroyed if the requestee declines. Once the requestee accepts, a friendship relation will
+be created between the two users and the request will be destroyed.
+<table>
+    <tr>
+        <th>Column Name</th>
+        <th>Data Type</th>
+        <th>Details</th>
+    </tr>
+            <tr>
+                <td>id</td>
+                <td>integer</td>
+                <td>primary key, not null</td>
+            </tr>
+            <tr>
+                <td>user_id</td>
+                <td>integer</td>
+                <td>indexed, not null, foreign key, references users</td>
+            </tr>
+            <tr>
+                <td>partner_id</td>
+                <td>integer</td>
+                <td>indexed, not null, foreign key, references users</td>
+            </tr>
+        </table>
+***
+# FRIENDSHIP
 <table>
     <tr>
         <th>Column Name</th>
