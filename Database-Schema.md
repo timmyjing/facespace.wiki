@@ -43,7 +43,7 @@
 
 # PROFILE
 
-NOTE: Might put some information on the users table otherwise will have to create a new profile entry for someone once their user information saves.
+NOTE: Might put some information on the users table otherwise will have to create a new profile entry for someone once their user information saves. User has one profile.
 
 <table>
     <tr>
@@ -59,7 +59,7 @@ NOTE: Might put some information on the users table otherwise will have to creat
     <tr>
         <td>user_id</td>
         <td>integer</td>
-        <td>not null, foreign key, references users, dependent destroy</td>
+        <td>not null, foreign key, references users, indexed, dependent destroy</td>
     </tr>
     <tr>
         <td>birth_date</td>
@@ -95,7 +95,7 @@ NOTE: Might put some information on the users table otherwise will have to creat
 
 ***
 # POSTS
-Statuses will be posts where receiver id is the same as the author id. This makes it so that the user profile page posts will be easier to be queried for through associations.
+Statuses will be posts where receiver id is the same as the author id. This makes it so that the user profile page posts will be easier to be queried for through association USER has_many received_posts. Still going through the pros and cons of having posts and comments under the same table.
 <table>
     <tr>
         <th>Column Name</th>
@@ -167,6 +167,7 @@ Statuses will be posts where receiver id is the same as the author id. This make
 Friend requests will be created with a status of "PENDING". This will be updated once the
 requestee accepts or destroyed if the requestee declines. Once the requestee accepts, a friendship relation will
 be created between the two users and the request will be destroyed.
+
 <table>
     <tr>
         <th>Column Name</th>
@@ -188,7 +189,12 @@ be created between the two users and the request will be destroyed.
                 <td>integer</td>
                 <td>indexed, not null, foreign key, references users</td>
             </tr>
-        </table>
+            <tr>
+                <td>acceptance</td>
+                <td>string</td>
+                <td>Initialized with "PENDING" status. Can be changed to "ACCEPTED" if other user accepts</td>
+            </tr>
+       </table>
 
 ***
 
@@ -220,6 +226,7 @@ be created between the two users and the request will be destroyed.
 ***
 
 # LIKES
+[user_id, post_id] combination is unique. Might add another validation in order to prevent the user from liking their own posts. Might consider adding likes for comments too.
 <table>
     <tr>
         <th>Column Name</th>
@@ -239,7 +246,12 @@ be created between the two users and the request will be destroyed.
             <tr>
                 <td>post_id</td>
                 <td>integer</td>
-                <td>indexed, not null, foreign key</td>
+                <td>indexed, null allowed, foreign key, references posts</td>
+            </tr>
+            <tr>
+                <td>comment_id</td>
+                <td>integer</td>
+                <td>indexed, null allowed, foreign key, references comments</td>
             </tr>
         </table>
 
