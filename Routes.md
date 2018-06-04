@@ -46,6 +46,6 @@
 ***
 
 ## Friendship
-* /friendship/ POST creates new friendship between two people
-* /friendship/id DELETE destroy friendship
+* <code>/friendship/</code> POST creates new friendship between two people
+* <code>/friendship/id</code> DELETE destroy friendship
 
