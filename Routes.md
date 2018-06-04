@@ -1,45 +1,45 @@
 # Frontend Routes
 ***
 
-* /signup user creation page
-* /login
-* /home home page with news feed
-* /users/id user profile, possibly might add string as URL
+* <code>/signup</code> user creation page
+* <code>/login</code> login form
+* <code>/home</code> home page with news feed
+* <code>/users/id</code> user profile, possibly might add string as URL
 
 # API Endpoints
 
-Users
-* /api/users 'GET' returns users for user search
-* /api/users 'POST' create a new user
+## Users
+* <code>/api/users</code> GET returns users for user search
+* <code>/api/users</code> POST create a new user
 
 Posts
-* /api/posts/ GET returns posts involving current user (post by self or to or by friends)
-* /api/posts/id SHOW returns individual post by id
-* /api/posts/id DELETE deletes post if made or received by current user
-* /api/posts/id PATCH edits post content
+* <code>/api/posts/</code> GET returns posts involving current user (post by self or to or by friends)
+* <code>/api/posts/id</code> SHOW returns individual post by id
+* <code>/api/posts/id</code> DELETE deletes post if made or received by current user
+* <code>/api/posts/id</code> PATCH edits post content
 
 Session
-* /api/session POST create a new login
-* /api/session DELETE logout
+* <code>/api/session</code> POST create a new login
+* <code>/api/session</code> DELETE logout
 
 Comments
-* /api/comments/ POST create new comment
-* /api/comments/id DELETE destroy comment
-* /api/comments/id PATCH edit comment
+* <code>/api/comments/</code> POST create new comment
+* <code>/api/comments/id</code> DELETE destroy comment
+* <code>/api/comments/id</code> PATCH edit comment
 
 Likes
-* /api/likes/ POST create like
-* /api/likes/:id DELETE delete like
+* <code>/api/likes/</code> POST create like
+* <code>/api/likes/id</code> DELETE delete like
 
 Profile
-* /api/profile/id SHOW returns user profile information
-* /api/profile/id PATCH edit user profile information
+* <code>/api/profile/id</code> SHOW returns user profile information
+* <code>/api/profile/id</code> PATCH edit user profile information
 
 
 Friend Requests
-* /api/friend_requests/ POST create new friend request
-* /api/friend_requests/:id PATCH accept friend request
-* /api/friend_requests/:id DELETE reject friend request
+* <code>/api/friend_requests/</code> POST create new friend request
+* <code>/api/friend_requests/id</code> PATCH accept friend request
+* <code>/api/friend_requests/id</code> DELETE reject friend request
 
 # Back-End Routes
 
