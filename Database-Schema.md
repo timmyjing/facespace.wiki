@@ -148,7 +148,9 @@ Statuses will be posts where receiver id is the same as the author id. This make
 
 
 ***
+
 # FRIEND REQUESTS
+
 Friend requests will be created with a status of "PENDING". This will be updated once the
 requestee accepts or destroyed if the requestee declines. Once the requestee accepts, a friendship relation will
 be created between the two users and the request will be destroyed.
@@ -174,8 +176,11 @@ be created between the two users and the request will be destroyed.
                 <td>indexed, not null, foreign key, references users</td>
             </tr>
         </table>
+
 ***
+
 # FRIENDSHIP
+
 <table>
     <tr>
         <th>Column Name</th>
@@ -200,6 +205,7 @@ be created between the two users and the request will be destroyed.
         </table>
 
 ***
+
 # LIKES
 <table>
     <tr>
