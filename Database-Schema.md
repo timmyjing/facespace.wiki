@@ -28,11 +28,6 @@
         <td>not null, indexed</td>
     </tr>
     <tr>
-        <td>birth_date</td>
-        <td>date</td>
-        <td>not null</td>
-    </tr>
-    <tr>
         <td>password_digest</td>
         <td>string</td>
         <td>not null</td>
@@ -42,10 +37,26 @@
         <td>string</td>
         <td>not null, indexed, unique</td>
     </tr>
+</table>
+
+***
+
+# PROFILE
+<table>
+    <tr>
+        <th>Column Name</th>
+        <th>Data Type</th>
+        <th>Details</th>
+    </tr>
+    <tr>
+        <td>birth_date</td>
+        <td>date</td>
+        <td>not null</td>
+    </tr>
     <tr>
         <td>gender</td>
-        <td>boolean</td>
-        <td>not null</td>
+        <td>string</td>
+        <td>not null, inclusion in "MALE, FEMALE"</td>
     </tr>
     <tr>
         <td>bio</td>
@@ -70,8 +81,8 @@
 </table>
 
 ***
-# POSTS/COMMENTS
-Comments will also be considered posts except with a parent post, Statuses will be posts where receiver id is null.
+# POSTS
+Statuses will be posts where receiver id is the same as the author id. This makes it so that the user profile page posts will be easier to be queried for through associations.
 <table>
     <tr>
         <th>Column Name</th>
@@ -91,7 +102,37 @@ Comments will also be considered posts except with a parent post, Statuses will 
     <tr>
         <td>receiver_id</td>
         <td>integer</td>
-        <td>indexed, null allowed, foreign key, references users</td>
+        <td>indexed, can be self in order to be a user status, foreign key, references users</td>
+    </tr>
+    <tr>
+        <td>content</td>
+        <td>text</td>
+        <td>not null</td>
+    </tr>
+</table>
+
+***
+# COMMENTS
+<table>
+    <tr>
+        <th>Column Name</th>
+        <th>Data Type</th>
+        <th>Details</th>
+    </tr>
+    <tr>
+        <td>id</td>
+        <td>integer</td>
+        <td>indexed, primary key</td>
+    </tr>
+    <tr>
+        <td>author_id</td>
+        <td>integer</td>
+        <td>indexed, not null, foreign key, references users</td>
+    </tr>
+    <tr>
+        <td>post_id</td>
+        <td>integer</td>
+        <td>indexed, null allowed, foreign key, references posts</td>
     </tr>
     <tr>
         <td>content</td>
@@ -99,11 +140,12 @@ Comments will also be considered posts except with a parent post, Statuses will 
         <td>not null</td>
     </tr>
     <tr>
-        <td>parent_post_id</td>
+        <td>parent_comment_id</td>
         <td>integer</td>
-        <td>foreign key for posts, self-joining, indexed, null if parent post</td>
+        <td>foreign key for comments, self-joining, indexed, null if parent comment</td>
     </tr>
 </table>
+
 
 ***
 # FRIENDS
