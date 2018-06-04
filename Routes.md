@@ -6,7 +6,7 @@
 * /home home page with news feed
 * /users/id user profile, possibly might add string as URL
 
-# API Routes
+# API Endpoints
 
 Users
 * /api/users 'GET' returns users for user search
@@ -18,6 +18,9 @@ Posts
 * /api/posts/id DELETE deletes post if made or received by current user
 * /api/posts/id PATCH edits post content
 
+Session
+* /api/session POST create a new login
+* /api/session DELETE logout
 
 Comments
 * /api/comments/ POST create new comment
