@@ -19,5 +19,5 @@ Profile
 * CommentsContainer > CommentsIndex, CommentsItem
 * FriendsContainer > FriendsIndex, FriendsItem
 * UserInfoContainer > UserInfo, UserInfoItem
-* UserImageContainers > UserImages,UserImageItem
+* UserImageContainer > UserImages,UserImageItem
 ![](https://raw.githubusercontent.com/timmyjing/facespace/master/wiki/UserShow.jpg)
