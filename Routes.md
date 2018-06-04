@@ -12,31 +12,31 @@
 * <code>/api/users</code> GET returns users for user search
 * <code>/api/users</code> POST create a new user
 
-Posts
+## Posts
 * <code>/api/posts/</code> GET returns posts involving current user (post by self or to or by friends)
 * <code>/api/posts/id</code> SHOW returns individual post by id
 * <code>/api/posts/id</code> DELETE deletes post if made or received by current user
 * <code>/api/posts/id</code> PATCH edits post content
 
-Session
+## Session
 * <code>/api/session</code> POST create a new login
 * <code>/api/session</code> DELETE logout
 
-Comments
+## Comments
 * <code>/api/comments/</code> POST create new comment
 * <code>/api/comments/id</code> DELETE destroy comment
 * <code>/api/comments/id</code> PATCH edit comment
 
-Likes
+## Likes
 * <code>/api/likes/</code> POST create like
 * <code>/api/likes/id</code> DELETE delete like
 
-Profile
+## Profile
 * <code>/api/profile/id</code> SHOW returns user profile information
 * <code>/api/profile/id</code> PATCH edit user profile information
 
 
-Friend Requests
+## Friend Requests
 * <code>/api/friend_requests/</code> POST create new friend request
 * <code>/api/friend_requests/id</code> PATCH accept friend request
 * <code>/api/friend_requests/id</code> DELETE reject friend request
@@ -45,7 +45,7 @@ Friend Requests
 
 ***
 
-Friendship
+## Friendship
 * /friendship/ POST creates new friendship between two people
 * /friendship/id DELETE destroy friendship
 
