@@ -3,7 +3,7 @@
 
 * <code>/signup</code> user creation page
 * <code>/login</code> login form
-* <code>/home</code> home page with news feed
+* <code>/</code> home page with news feed, requires login, redirected to single signup/login page unless signed in
 * <code>/users/id</code> user profile, possibly might add string as URL
 
 # API Endpoints
