@@ -1,6 +1,5 @@
 <pre>
 { entities: {
-   current_user: { id: 1},
    users: {
      byId:{ 1:{id: 1, first_name: "Jeff", last_name: "Party", profile_img: "dummyurl" },
             2:{id: 2, first_name: "Foo", last_name: "Bar", profile_img: "blahurl"},
