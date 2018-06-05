@@ -141,7 +141,7 @@ Statuses will be posts where receiver id is the same as the author id. This make
 # `FRIEND REQUESTS`
 
 Friend requests will be created with a status of "PENDING". This will be updated once the
-requestee accepts or destroyed if the requestee declines. Once the requestee accepts, a friendship relation will
+requestee accepts or if the requestee declines. Once the requestee accepts, a friendship relation will
 be created between the two users and the request will be destroyed.
 
 <table>
@@ -168,7 +168,7 @@ be created between the two users and the request will be destroyed.
             <tr>
                 <td>acceptance</td>
                 <td>string</td>
-                <td>Initialized with "PENDING" status. Can be changed to "ACCEPTED" if other user accepts</td>
+                <td>Initialized with "PENDING" status. Can be changed to "ACCEPTED" if other user accepts or updated to "DECLINED". Won't be deleted. Friends can unfriend and refriend.</td>
             </tr>
        </table>
 
