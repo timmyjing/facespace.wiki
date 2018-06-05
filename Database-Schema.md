@@ -1,4 +1,4 @@
-# Users
+# `Users`
 ***
 
 <table>
@@ -37,30 +37,6 @@
         <td>string</td>
         <td>not null, indexed, unique</td>
     </tr>
-</table>
-
-***
-
-# PROFILE
-
-NOTE: Might put some information on the users table otherwise will have to create a new profile entry for someone once their user information saves. User has one profile.
-
-<table>
-    <tr>
-        <th>Column Name</th>
-        <th>Data Type</th>
-        <th>Details</th>
-    </tr>
-    <tr>
-        <td>id</td>
-        <td>integer</td>
-        <td>not null, primary key</td>
-    </tr>
-    <tr>
-        <td>user_id</td>
-        <td>integer</td>
-        <td>not null, foreign key, references users, indexed, dependent destroy</td>
-    </tr>
     <tr>
         <td>birth_date</td>
         <td>date</td>
@@ -94,7 +70,7 @@ NOTE: Might put some information on the users table otherwise will have to creat
 </table>
 
 ***
-# POSTS
+# `POSTS`
 Statuses will be posts where receiver id is the same as the author id. This makes it so that the user profile page posts will be easier to be queried for through association USER has_many received_posts. Still going through the pros and cons of having posts and comments under the same table.
 <table>
     <tr>
@@ -125,7 +101,7 @@ Statuses will be posts where receiver id is the same as the author id. This make
 </table>
 
 ***
-# COMMENTS
+# `COMMENTS`
 <table>
     <tr>
         <th>Column Name</th>
@@ -162,7 +138,7 @@ Statuses will be posts where receiver id is the same as the author id. This make
 
 ***
 
-# FRIEND REQUESTS
+# `FRIEND REQUESTS`
 
 Friend requests will be created with a status of "PENDING". This will be updated once the
 requestee accepts or destroyed if the requestee declines. Once the requestee accepts, a friendship relation will
@@ -198,7 +174,7 @@ be created between the two users and the request will be destroyed.
 
 ***
 
-# FRIENDSHIP
+# `FRIENDSHIP`
 
 <table>
     <tr>
@@ -225,7 +201,7 @@ be created between the two users and the request will be destroyed.
 
 ***
 
-# LIKES
+# `LIKES`
 [user_id, post_id] combination is unique. Might add another validation in order to prevent the user from liking their own posts. Might consider adding likes for comments too.
 <table>
     <tr>
