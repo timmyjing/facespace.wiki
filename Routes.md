@@ -11,6 +11,8 @@
 ## Users
 * <code>/api/users</code> GET returns users for user search
 * <code>/api/users</code> POST create a new user
+* <code>/api/users/id</code> SHOW returns an individual users public information in order to populate a user profile
+
 
 ## Posts
 * <code>/api/posts/</code> GET returns posts involving current user (post by self or to or by friends)
@@ -31,21 +33,14 @@
 * <code>/api/likes/</code> POST create like
 * <code>/api/likes/id</code> DELETE delete like
 
-## Profile
-* <code>/api/profile/id</code> SHOW returns user profile information
-* <code>/api/profile/id</code> PATCH edit user profile information
-
-
 ## Friend Requests
 * <code>/api/friend_requests/</code> POST create new friend request
 * <code>/api/friend_requests/id</code> PATCH accept friend request
 * <code>/api/friend_requests/id</code> DELETE reject friend request
 
-# Back-End Routes
-
-***
-
 ## Friendship
+Note: not sure whether to nest under api namespacing or not with friend requests
 * <code>/friendship/</code> POST creates new friendship between two people
 * <code>/friendship/id</code> DELETE destroy friendship
+
 
