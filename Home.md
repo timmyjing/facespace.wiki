@@ -1,5 +1,7 @@
 Welcome to the facespace wiki!
 
+[LIVE SITE](https://facespaced.herokuapp.com/#/)
+
 +[MVP List](https://github.com/timmyjing/facespace/wiki/MVP-List)
 
 +[Routes](https://github.com/timmyjing/facespace/wiki/Routes)
